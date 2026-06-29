@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS scores (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    player_name VARCHAR(32) NOT NULL,
+    score INT NOT NULL,
+    level INT NOT NULL,
+    duration_seconds INT NOT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
